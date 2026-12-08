@@ -1,0 +1,29 @@
+2026-12-02 10:51:57,524 ERROR Failed on NaturalWater.gpkg: 'name'
+2026-12-02 10:51:57,550 ERROR Failed on River.gpkg: 'name'
+2026-12-02 10:51:57,572 ERROR Failed on settlement.gpkg: 'name'
+2026-12-02 10:51:57,601 INFO Finished 3 files in 2.5 seconds
+2026-12-02 10:53:48,720 ERROR Failed on NaturalWater.gpkg: 'name'
+2026-12-02 10:53:48,733 ERROR Failed on River.gpkg: 'name'
+2026-12-02 10:53:48,747 ERROR Failed on settlement.gpkg: 'name'
+2026-12-02 10:53:48,758 INFO Finished 3 files in 0.5 seconds
+2026-12-02 10:54:38,254 ERROR Failed on NaturalWater.gpkg: 'lga'
+2026-12-02 10:54:38,271 ERROR Failed on River.gpkg: 'lga'
+2026-12-02 10:54:38,286 ERROR Failed on settlement.gpkg: 'lga'
+2026-12-02 10:54:38,297 INFO Finished 3 files in 0.5 seconds
+2026-12-02 10:56:35,018 ERROR Failed on NaturalWater.gpkg: Area not found: ojo
+2026-12-02 10:56:35,044 ERROR Failed on River.gpkg: Area not found: ojo
+2026-12-02 10:56:35,066 ERROR Failed on settlement.gpkg: Area not found: ojo
+2026-12-02 10:56:35,081 INFO Finished 3 files in 0.7 seconds
+2026-12-02 10:57:01,247 INFO Mapped NaturalWater.gpkg
+2026-12-02 10:57:01,745 INFO Mapped River.gpkg
+2026-12-02 11:17:11,139 INFO Mapped NaturalWater.gpkg
+2026-12-02 11:17:11,616 INFO Mapped River.gpkg
+2026-12-02 11:24:08,982 INFO Mapped NaturalWater.gpkg
+2026-12-02 11:24:09,322 INFO Mapped River.gpkg
+2026-12-02 11:27:36,818 INFO Clipped NaturalWater.gpkg : 6 points
+2026-12-02 11:27:36,939 INFO Clipped River.gpkg : 7 points
+2026-12-02 11:29:08,708 INFO Clipped settlement.gpkg : 3109 points
+2026-12-02 11:29:18,365 INFO Mapped NaturalWater_clipped.gpkg
+2026-12-02 11:29:18,828 INFO Mapped River_clipped.gpkg
+2026-12-02 11:29:20,754 INFO Mapped settlement_clipped.gpkg
+2026-12-02 11:29:20,797 INFO Finished 6 files in 104.9 seconds

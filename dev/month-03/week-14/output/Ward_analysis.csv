@@ -1,0 +1,16 @@
+country,iso3,state,statecode,lga,lga_alt_names,ward,ward_alt_names,ward_v1_grid3,ward_in_grid3_ward_list,multipart_count,source,date,area_sqkm,area_km2,Settlement_Count,Mean_Elevation,water_id,dist_m_water_body,river_id,dist_m_river
+Nigeria,NGA,Lagos,LA,Ojo,,0,,,1.0,1.0,CIESIN,2026-10-16,4.964207393869749,4.96,239,7.0,0,1.45,0,2.04
+Nigeria,NGA,Lagos,LA,Ojo,,1,Egan - Ojo,,1.0,1.0,CIESIN,2026-10-16,10.338479416322496,10.33,17,3.9,0,0.0,6,4.43
+Nigeria,NGA,Lagos,LA,Ojo,,2,,,1.0,1.0,CIESIN,2026-10-16,11.632251803754075,11.62,238,3.0,0,0.0,0,2.89
+Nigeria,NGA,Lagos,LA,Ojo,,3,,,1.0,1.0,CIESIN,2026-10-16,34.14861799427554,34.12,466,3.3,4,1.32,0,0.0
+Nigeria,NGA,Lagos,LA,Ojo,,4,"Igbo Elerin, Igbo Elerin/Ishasi",,1.0,1.0,CIESIN,2026-10-16,8.343666261048245,8.34,267,5.5,4,0.0,0,0.0
+Nigeria,NGA,Lagos,LA,Ojo,,5,,,1.0,1.0,CIESIN,2026-10-16,13.81075879173103,13.8,312,5.5,1,0.0,0,0.0
+Nigeria,NGA,Lagos,LA,Ojo,,6,"Ilogbo, Ilogbo Elegba",,1.0,1.0,CIESIN,2026-10-16,9.902972014708592,9.9,350,5.1,0,0.0,0,2.55
+Nigeria,NGA,Lagos,LA,Ojo,,7,,,1.0,1.0,CIESIN,2026-10-16,15.346285394521242,15.33,296,6.6,0,0.0,6,0.0
+Nigeria,NGA,Lagos,LA,Ojo,,8,,,1.0,4.0,CIESIN,2026-10-16,29.051718858085472,29.03,23,3.7,0,0.0,3,1.87
+Nigeria,NGA,Lagos,LA,Ojo,,9,,,1.0,1.0,CIESIN,2026-10-16,1.4771210183137795,1.48,70,6.1,0,0.74,4,3.04
+Nigeria,NGA,Lagos,LA,Ojo,,10,Ojo,,1.0,1.0,CIESIN,2026-10-16,4.0106975916722245,4.01,165,5.4,0,0.0,4,1.16
+Nigeria,NGA,Lagos,LA,Ojo,,11,"Okoko, Okomaiko",,1.0,1.0,CIESIN,2026-10-16,4.0494741253451405,4.05,155,8.2,0,1.01,0,2.18
+Nigeria,NGA,Lagos,LA,Ojo,,12,"Otto Awori, Oto- Awori",,1.0,1.0,CIESIN,2026-10-16,3.4759813159309627,3.47,89,5.5,1,0.0,0,1.46
+Nigeria,NGA,Lagos,LA,Ojo,,13,"Sabo, Sabo Oniba",,1.0,1.0,CIESIN,2026-10-16,5.376637370736655,5.37,250,4.5,0,0.0,4,3.8
+Nigeria,NGA,Lagos,LA,Ojo,,14,Tafi,,1.0,2.0,CIESIN,2026-10-16,14.933979963941118,14.92,120,4.8,5,0.0,3,5.44

@@ -22,4 +22,7 @@ How to perfom vector geoprocessing operations in python.
 Tried to display my maps using matplot but boundary and water were not on each other.
 Reprojected both layers to the same EPSG.
 
-## My Natural Water Vector Explore
+## My Wards Vector Explore
+Reprojected the wards for my study area to 32631 and computed the area in kmsq for each wards.
+Compared the infile area to my computed area and had a mean difference of mean 0.009007kmsq.
+Used 32631 for my reprojected CRS due to the fact that it falls in the 31N zone of Nigeria.

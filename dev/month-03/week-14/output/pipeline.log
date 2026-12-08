@@ -1,0 +1,5 @@
+2026-12-07 15:39:53,562 INFO Loaded 15 wards, 6 water bodies, 7 rivers and 2546560 settlements.
+2026-12-07 15:40:38,238 INFO Clipped 3109 settlement within study area.
+2026-12-07 15:40:51,531 WARNING 52 Settlements are missing from Study area.
+2026-12-07 15:40:53,612 INFO Wrote outputs to month-03\week-14\output.
+2026-12-07 15:40:53,613 INFO Pipeline finished in 100.0 seconds.

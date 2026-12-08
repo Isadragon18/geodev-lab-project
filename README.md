@@ -69,6 +69,9 @@ The data is not in this repository. Every source is linked in
 
 ## Month 3: Geospatial Python and Automation
 - Week 10: Geopandas. Loaded, checked, joined, and mapped my ward layer in code.
+- Week 11: CRS and Spatial operations. Reprojected to EPSG: 32631 and measured the water area in each wards.
+- Week 12: Raster. Computed the mean DEM of my study area and summarized it per wards.
+- Week 13: Batch Processing. my_batch.py process the study area & features to one CRS and clips each feature to the study area (also creates a map for each features).
 
 ## Progress
 
